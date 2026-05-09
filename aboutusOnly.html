@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us</title>
+    <link rel="stylesheet" href="(1)about us.css">
+    <link href="https://fonts.googleapis.com/css2?family=Jacques+Francois+Shadow&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<style>
+    body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.about {
+    background-color: rgba(53, 2, 0, 1);
+    color: white;
+    padding: 100px 20px;
+    min-height: 100vh; /* FIXED */
+    position: relative;
+    overflow: hidden;
+}
+
+/* LOGO */
+.logo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* HEADINGS */
+.about h1 {
+    font-family: 'Jacques Francois Shadow', serif;
+    text-align: center;
+    letter-spacing: 4px;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-left: 13%;
+    margin-bottom: -1%;
+}
+
+/* TEXT */
+.about p {
+    max-width: 75%;
+    margin: 20px auto;
+}
+
+/* BUTTON */
+.about button {
+    background-color: rgba(189, 147, 94, 1);
+    color: rgba(53, 2, 0, 1);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* GET SECTION */
+.get {
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* VISION MISSION */
+.vm-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.vision-box,
+.mission-box {
+    background: white;
+    color: rgba(53, 2, 0, 1);
+    padding: 15px;
+    width: 50%;
+    border-radius: 5px;
+}
+
+.vision-box h3,
+.mission-box h3 {
+    margin-left: 10px;
+}
+
+/* CORNERS */
+.corner {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    background: white;
+    border-radius: 50%;
+}
+
+.top-right {
+    top: -40px;
+    right: -40px;
+}
+
+.bottom-left {
+    bottom: -40px;
+    left: -40px;
+}
+
+/* DECOR CIRCLES */
+.about::before,
+.about::after {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 3px solid rgba(189, 147, 94, 1);
+    border-radius: 50%;
+}
+
+.about::before {
+    top: -120px;
+    left: -120px;
+}
+
+.about::after {
+    bottom: -150px;
+    right: -150px;
+}
+</style>
+
+<section class="about">
+
+    <img src="logo.png" alt="Logo" class="logo">
+
+    <h1>HERO ACADEMIA</h1>
+
+    <h2>About us</h2>
+     <p>
+        Academia High School is a secondary educational institution committed to delivering 
+        quality, accessible, and relevant education to its learners. It provides a standards-based 
+        curriculum aligned with national educational goals, designed to develop students’ 
+        competencies while promoting critical thinking, creativity, and lifelong learning. 
+        The school is supported by qualified educators dedicated to fostering academic excellence.
+        <br><br>
+        In addition to academic development, Academia High School upholds the formation of 
+        values and character among its learners. It promotes discipline, respect, and social 
+        responsibility through meaningful programs and community engagement, preparing students 
+        for higher education and active participation in society.
+    </p>
+
+    <!-- VISION & MISSION -->
+    <div class="vm-container">
+        <div class="vision-box">
+            <h3>Vision</h3>
+            <p>
+                Academia High School envisions itself as a center of excellence in secondary education, 
+                producing competent, values-oriented, and globally competitive graduates.
+            </p>
+        </div>
+
+        <div class="mission-box">
+            <h3>Mission</h3>
+            <p>
+                Academia High School is committed to providing quality and inclusive education through 
+                effective instruction and a nurturing environment.
+            </p>
+        </div>
+    </div>
+
+    <!-- GET STARTED -->
+    <div class="get">
+        <a href="operational-dashboard.html">
+            <button>Back</button>
+        </a>
+    </div>
+
+    <!-- DECOR -->
+    <div class="corner top-right"></div>
+    <div class="corner bottom-left"></div>
+
+</section>
+
+</body>
+</html>

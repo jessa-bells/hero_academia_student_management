@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    font-family: Jacques Francois Shadow;
+}
+
+.login-section {
+    background-color: rgba(53, 2, 0, 1);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    height: 100vh;
+    align-content: center;
+}
+
+.logo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 40%;
+    display: block;
+    margin: 0 auto 5px;
+}
+
+.login-section h1 {
+    padding-top: -3px;
+    padding-bottom: 35px;
+    margin: 0 auto 10px;
+}
+
+.login-section h3 {
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.login-box {
+    background-color: rgba(189, 147, 94, 1);
+    width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    color: rgba(53, 2, 0, 1);
+}
+
+.login-box input {
+    width: 75%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    background-color: #ddd;
+}
+
+.login-section h1 {
+    font-family: 'Jacques Francois Shadow', serif;
+    font-size: 40px;
+    margin: 0;
+    letter-spacing: 4px;
+}
+
+.login-section h2 {
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.login-section h5 {
+    font-family: Arial, sans-serif;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+    font-weight: normal;
+}
+
+/* make sure section can hold positioned elements */
+.login-section {
+    position: relative;
+    overflow: hidden;
+}
+
+/* TOP LEFT CIRCLE */
+.login-section::before {
+    content: "";
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    border: 3px solid rgba(189, 147, 94, 1);
+    border-radius: 50%;
+    top: -120px;
+    left: -120px;
+}
+
+/* BOTTOM RIGHT CIRCLE */
+.login-section::after {
+    content: "";
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    border: 3px solid rgba(189, 147, 94, 1);
+    border-radius: 50%;
+    bottom: -150px;
+    right: -150px;
+}
+
+/* allow positioning */
+.login-section {
+    position: relative;
+    overflow: hidden;
+}
+
+/* COMMON STYLE FOR ALL CIRCLES */
+.corner {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    background-color: white;
+    border-radius: 70%;
+}
+/* TOP RIGHT */
+.top-right {
+    top: -40px;
+    right: -40px;
+}
+
+/* BOTTOM LEFT */
+.bottom-left {
+    bottom: -40px;
+    left: -40px;
+}
+
+.login-box button {
+    background-color:rgba(53, 2, 0, 1);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-weight: bold;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.forgot-link {
+    color: rgb(170, 60, 32);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.forgot-link:hover {
+    text-decoration: underline;
+}

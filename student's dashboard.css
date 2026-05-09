@@ -1,0 +1,301 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: rgba(189, 147, 94, 1);
+  overflow: auto;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: rgba(53, 2, 0, 1);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 18px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 40%;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.search-bar {
+  margin-left: 45px;
+  padding: 8px 35px;
+  border-radius: 20px;
+  border: none;
+}
+
+/* TOP BUTTONS */
+.select {
+  padding: 8px;
+  border-radius: 5px;
+  background-color: rgba(189, 147, 94, 1);
+}
+
+.nav-btn {
+  background-color: white;
+  color: #350200;
+  border: 1px solid #350200;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.nav-btn a {
+  color: #350200;
+  text-decoration: none;
+}
+
+.active-btn {
+  background-color: #350200;
+  color: white;
+}
+
+.active-btn a {
+  color: white;
+}
+
+/* LAYOUT */
+.container {
+  display: flex;
+  min-height: calc(100vh - 80px);
+}
+
+/* PROFILE SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: #f7f0ea;
+  border-right: 4px solid #350200;
+  padding: 25px 18px;
+  text-align: center;
+}
+
+.profile_icon {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #bd935e;
+  background: white;
+  padding: 5px;
+  margin-bottom: 20px;
+}
+
+.sidebar h4 {
+  background: #350200;
+  color: white;
+  padding: 12px;
+  border-radius: 12px;
+  margin: 10px 0 20px;
+  font-size: 22px;
+  font-family: 'Jacques Francois Shadow', serif;
+  font-weight: lighter;
+  letter-spacing: 2px;
+}
+
+.sidebar h5 {
+  background: white;
+  color: #350200;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  font-weight: normal;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.sidebar h5 a {
+  color: #350200;
+  word-break: break-all;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 25px 35px;
+}
+
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 34px;
+  font-family: 'Jacques Francois Shadow', serif;
+  color: rgba(53, 2, 0, 1);
+}
+
+/* UPPER INFO */
+.upper-table,
+.lower-table {
+  background-color: white;
+  border-radius: 8px;
+  overflow: auto;
+  padding: 10px;
+  color: rgba(53, 2, 0, 1);
+}
+
+.lower-table {
+  margin-top: -8px;
+}
+
+.upper-table-header {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  padding: 10px;
+  text-align: left;
+  font-weight: bold;
+  gap: 15px;
+}
+
+/* SCHEDULE TABLE */
+.table-scroll {
+  background-color: white;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.table-container {
+  min-width: 1350px;
+}
+
+.table-header,
+.table-row {
+  display: grid;
+  grid-template-columns: 60px 100px 230px 90px 90px 100px 120px 170px 100px 180px 180px 100px;
+  align-items: center;
+  text-align: center;
+  padding: 12px 10px;
+  column-gap: 10px;
+  font-size: 15px;
+}
+
+.table-header {
+  background-color: #d89a9a;
+  font-weight: bold;
+  border-radius: 10px 10px 0 0;
+}
+
+.table-row {
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.table-row div {
+  white-space: normal;
+  overflow-wrap: break-word;
+  line-height: 1.3;
+}
+
+/* COR / GRADES */
+#cor table,
+#grades table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#cor td,
+#cor th,
+#grades td,
+#grades th {
+  border: 1px solid #350200;
+  padding: 8px;
+}
+
+#cor th,
+#grades th {
+  background-color: #bd935e;
+}
+
+/* FINAL LAYOUT FIX */
+
+body {
+  overflow-x: hidden;
+}
+
+.container {
+  display: flex;
+  width: 100%;
+  min-height: calc(100vh - 80px);
+}
+
+.sidebar {
+  width: 260px;
+  min-width: 260px;
+  max-width: 260px;
+  min-height: calc(100vh - 80px);
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* make tables scroll only inside their own area */
+.table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  background: white;
+  border-radius: 10px;
+}
+
+/* wider table, but contained */
+.table-container {
+  width: max-content;
+  min-width: 1350px;
+}
+
+/* prevent page-wide horizontal scrolling */
+.section {
+  max-width: 100%;
+  overflow: hidden;
+}
+
+/* make COR content stay inside main area */
+#cor > div {
+  max-width: 100%;
+  overflow-x: auto;
+  box-sizing: border-box;
+}
+
+/* fix profile card consistency */
+.profile_icon {
+  display: block;
+  margin: 0 auto 20px;
+}
+
+.sidebar h4,
+.sidebar h5 {
+  width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+}

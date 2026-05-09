@@ -1,0 +1,160 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Jacques Francois Shadow', serif;
+    background-color: #350200;
+}
+
+.login-section {
+    background-color: #350200;
+    color: white;
+    text-align: center;
+    min-height: 100vh;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.login-section::before,
+.login-section::after {
+    content: "";
+    position: absolute;
+    width: 550px;
+    height: 550px;
+    border: 3px solid #bd935e;
+    border-radius: 50%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.login-section::before {
+    top: -120px;
+    left: -120px;
+}
+
+.login-section::after {
+    bottom: -150px;
+    right: -150px;
+}
+
+.corner {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    background-color: white;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.top-right {
+    top: -80px;
+    right: -80px;
+}
+
+.bottom-left {
+    bottom: -80px;
+    left: -80px;
+}
+
+.logo {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    margin-bottom: 5px;
+    z-index: 3;
+}
+
+h1 {
+    font-size: 35px;
+    letter-spacing: 4px;
+    margin: 0 0 20px;
+    z-index: 3;
+}
+
+.login-box {
+    background-color: #bd935e;
+    width: 100%;
+    max-width: 500px;
+    padding: 24px 30px;
+    color: #350200;
+    border-radius: 5px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    z-index: 3;
+}
+
+.login-box h2 {
+    font-family: Arial, sans-serif;
+    letter-spacing: 5px;
+    margin: 0 0 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-box input,
+.login-box select {
+    width: 85%;
+    padding: 10px 12px;
+    margin: 6px 0;
+    border: none;
+    background-color: #eee;
+    border-radius: 2px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.name-row {
+    width: 85%;
+    display: flex;
+    gap: 10px;
+}
+
+.name-row input {
+    width: 50%;
+}
+
+.login-box button {
+    background-color: #350200;
+    color: white;
+    border: none;
+    width: 85%;
+    padding: 11px;
+    font-weight: bold;
+    margin-top: 10px;
+    cursor: pointer;
+    letter-spacing: 2px;
+}
+
+.login-box button:hover {
+    background-color: #5a0400;
+}
+
+.login-section h5 {
+    font-family: Arial, sans-serif;
+    margin: 14px 0 0;
+    font-weight: normal;
+}
+
+.forgot-link {
+    color: #aa3c20;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.message {
+    width: 85%;
+    margin: 0 auto 10px;
+    background: white;
+    padding: 8px;
+    color: #350200;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    box-sizing: border-box;
+}

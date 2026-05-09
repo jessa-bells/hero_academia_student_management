@@ -1,0 +1,1 @@
+<!DOCTYPE html><html><head><title>Forgot</title></head><body><h2>Forgot account page</h2><a href='login.php'>Back to Login</a></body></html>

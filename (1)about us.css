@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.about {
+    background-color: rgba(53, 2, 0, 1);
+    color: white;
+    padding: 100px 20px;
+    min-height: 100vh; /* FIXED */
+    position: relative;
+    overflow: hidden;
+}
+
+/* LOGO */
+.logo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* HEADINGS */
+.about h1 {
+    font-family: 'Jacques Francois Shadow', serif;
+    text-align: center;
+    letter-spacing: 4px;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin-left: 13%;
+    margin-bottom: -1%;
+}
+
+/* TEXT */
+.about p {
+    max-width: 75%;
+    margin: 20px auto;
+}
+
+/* BUTTON */
+.about button {
+    background-color: rgba(189, 147, 94, 1);
+    color: rgba(53, 2, 0, 1);
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* GET SECTION */
+.get {
+    text-align: center;
+    margin-top: 40px;
+    gap: 30px;
+}
+
+.get a {
+    display: block;
+    margin-bottom: 15px;
+}
+
+.get a:last-child {
+    margin-bottom: 0;
+}
+
+/* VISION MISSION */
+.vm-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+    max-width: 900px;
+}
+
+.vision-box,
+.mission-box {
+    background: white;
+    color: rgba(53, 2, 0, 1);
+    padding: 15px;
+    width: 50%;
+    border-radius: 5px;
+}
+
+.vision-box h3,
+.mission-box h3 {
+    margin-left: 10px;
+}
+
+/* CORNERS */
+.corner {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    background: white;
+    border-radius: 50%;
+}
+
+.top-right {
+    top: -40px;
+    right: -40px;
+}
+
+.bottom-left {
+    bottom: -40px;
+    left: -40px;
+}
+
+/* DECOR CIRCLES */
+.about::before,
+.about::after {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    border: 3px solid rgba(189, 147, 94, 1);
+    border-radius: 50%;
+}
+
+.about::before {
+    top: -120px;
+    left: -120px;
+}
+
+.about::after {
+    bottom: -150px;
+    right: -150px;
+}

@@ -1,0 +1,380 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgba(189, 147, 94, 1);
+    overflow-y: auto;
+}
+
+/* Top Navbar */
+.navbar {
+    background-color: rgba(53, 2, 0, 1);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 40%;
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 40%;
+}
+
+.nav-links a {
+    color: white;
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.search-bar {
+    padding: 5px 35px;
+    border-radius: 20px;
+    border: none;
+    margin-left: 80px;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Layout */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background-color: #f3f3f3;
+    padding: 20px;
+}
+
+.menu-item {
+    padding: 12px;
+    margin: 10px 0;
+    background-color: rgba(53, 2, 0, 1);
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.menu-item.active {
+    background-color: #c89c64;
+    color: black;
+}
+
+/* Main Content */
+.main {
+    flex: 1;
+    padding: 20px;
+}
+
+.section {
+    display: none;
+}
+
+.section.active {
+    display: block;
+}
+
+.title {
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 30px;
+    font-family: 'Jacques Francois Shadow';
+    color: rgba(53, 2, 0, 1);
+}
+
+/* Tables */
+.table-container {
+    background-color: white;
+    border-radius: 10px;
+    overflow: auto;
+}
+
+.table-header {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background-color: #d89a9a;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.upper-table {
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.lower-table {
+    background-color: white;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-top: -15px;
+    color: rgba(53, 2, 0, 1);
+}
+
+.upper-table-header {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background-color: white;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.table-row {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    align-items: center;
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.actions span {
+    padding: 4px 8px;
+    font-size: 11px;
+    border-radius: 4px;
+    cursor: pointer;
+    background-color: #350200; /* Matching your theme */
+    color: white;
+    text-align: center;
+    min-width: 45px;
+}
+
+.actions span:hover {
+    background-color: #5a0400;
+}
+
+.add-btn {
+    background: #350200;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+/* Modal */
+/* Modal Background (Dimmed screen) */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%;
+    background: rgba(0,0,0,0.6); /* Dim the background */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+/* Modal Box */
+.modal-content {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    width: 350px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.modal-content input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.save-modal-btn { background: #350200; color: white; border: none; padding: 10px; flex: 1; border-radius: 5px; cursor: pointer; }
+.cancel-modal-btn { background: #ccc; border: none; padding: 10px; flex: 1; border-radius: 5px; cursor: pointer; }
+
+.table-header, .table-row {
+    display: grid;
+    /* We give more 'fr' (fractional units) to wider data like Email and Names */
+    /* Total: 10 columns */
+    grid-template-columns: 0.6fr 1fr 1fr 1fr 1.8fr 1.2fr 0.7fr 0.8fr 0.8fr 1.2fr; 
+    gap: 15px; /* Increased gap for breathing room */
+    align-items: center;
+    padding: 12px 10px;
+    font-size: 14px; /* Slightly smaller font helps with the cramped look */
+}
+
+/* Ensure emails don't break the layout if they are very long */
+.table-row div {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* Allow email to show full text on hover if it's cut off */
+.table-row div:nth-child(5):hover {
+    overflow: visible;
+    white-space: normal;
+    word-break: break-all;
+    background: #fff;
+    position: relative;
+    z-index: 10;
+}
+
+/* Student Table Layout (10 Columns) */
+.student-grid {
+    grid-template-columns: 0.6fr 1fr 1fr 1fr 1.8fr 1.2fr 0.7fr 0.8fr 0.8fr 1.2fr;
+}
+
+/* Teacher Table Layout (6 Columns) */
+.teacher-grid {
+    grid-template-columns: 1.5fr 1.2fr 1fr 1.2fr 1.5fr 0.8fr;
+}
+
+/* Base style for both */
+.table-header, .table-row {
+    display: grid;
+    gap: 15px;
+    align-items: center;
+    padding: 12px 10px;
+    font-size: 14px;
+}.profile_icon { width:150px; height:150px; object-fit:cover; border-radius:40%; display:block; margin:0 auto 5px; }
+
+.modal-content select {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+}
+
+.student-grid {
+    min-width: 1200px;
+    grid-template-columns: 130px 130px 130px 130px 220px 160px 100px 100px 100px 140px;
+}
+
+.teacher-grid {
+    min-width: 1100px;
+    grid-template-columns: 180px 180px 180px 180px 180px 180px;
+}
+
+.table-header,
+.table-row {
+    width: max-content;
+}
+
+.table-row div {
+    overflow: visible;
+    text-overflow: unset;
+    white-space: normal;
+    word-break: break-word;
+}
+
+/* FIX SIDEBAR NAVIGATION */
+.sidebar {
+    width: 240px;
+    min-width: 240px;
+    max-width: 240px;
+    box-sizing: border-box;
+}
+
+.menu-item {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.container {
+    display: flex;
+}
+
+.main {
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+}
+
+/* CLEAN ADMIN TABLES */
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 10px;
+}
+
+.student-grid {
+    min-width: 1200px;
+    grid-template-columns: 150px 140px 140px 140px 230px 170px 110px 120px 120px 130px;
+}
+
+.teacher-grid {
+    min-width: 1100px;
+    grid-template-columns: 200px 180px 180px 200px 200px 180px;
+}
+
+.table-header,
+.table-row {
+    width: max-content;
+    box-sizing: border-box;
+}
+
+.table-row div {
+    overflow: visible;
+    text-overflow: unset;
+    white-space: normal;
+    word-break: break-word;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.actions span {
+    min-width: 55px;
+    text-align: center;
+}
